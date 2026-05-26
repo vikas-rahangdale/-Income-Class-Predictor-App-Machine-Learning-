@@ -1,0 +1,9 @@
+scikit-learn
+scipy
+seaborn
+matplotlib
+ipykernel
+streamlit
+xgboost
+imbalanced-learn
+
